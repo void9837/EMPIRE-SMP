@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empire Ranking Minecraft</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>⚜ EMPIRE RANKING ⚜</h1>
+  <p>LE CLASSEMENT DES GRANDS EMPIRES</p>
+  <span>MINECRAFT • GUERRES • DIPLOMATIE</span>
+</header>
+
+<nav>
+  <button onclick="showPage('accueil')">🏰 Accueil</button>
+  <button onclick="showPage('empires')">👑 Empires</button>
+  <button onclick="showPage('relations')">🤝 Relations</button>
+  <button onclick="showPage('ajouter')">📜 Ajouter</button>
+</nav>
+
+<main>
+<section id="accueil" class="page active">
+<h2>🏆 Le royaume</h2>
+<div class="stats">
+<div class="card"><strong id="total">0</strong><p>Empires</p></div>
+<div class="card"><strong id="membres">0</strong><p>Membres</p></div>
+<div class="card"><strong id="alliances">0</strong><p>Relations</p></div>
+</div>
+<h2>👑 TOP 3 DES EMPIRES</h2>
+<div id="top"></div>
+</section>
+
+<section id="empires" class="page">
+<h2>👑 Classement des empires</h2>
+<div id="liste"></div>
+</section>
+
+<section id="relations" class="page">
+<h2>🤝 Relations diplomatiques</h2>
+<div id="relationsListe"></div>
+</section>
+
+<section id="ajouter" class="page">
+<h2>⚜ Ajouter un empire</h2>
+<form id="formEmpire">
+<label>Nom de l'empire</label>
+<input id="nom" required placeholder="Empire de Valoria">
+
+<label>Dirigeant</label>
+<input id="chef" required placeholder="Pseudo Minecraft">
+
+<label>Blason</label>
+<input id="blason" value="🏰">
+
+<label>Nombre de membres</label>
+<input id="membresInput" type="number" min="0" required>
+
+<label>Territoires</label>
+<input id="territoires" type="number" min="0" required>
+
+<label>Puissance</label>
+<input id="puissance" type="number" min="0" required>
+
+<button type="submit">Créer l'empire</button>
+</form>
+
+<h2>⚔️ Déclarer une relation</h2>
+<form id="formRelation">
+<label>Empire 1</label>
+<select id="empire1" required></select>
+
+<label>Empire 2</label>
+<select id="empire2" required></select>
+
+<label>Relation</label>
+<select id="type">
+<option value="Alliance">🤝 Alliance</option>
+<option value="Neutre">🕊 Neutre</option>
+<option value="Guerre">⚔️ Guerre</option>
+</select>
+
+<label>Description</label>
+<input id="description" placeholder="Description de la relation">
+
+<button type="submit">Enregistrer</button>
+</form>
+
+<p id="message"></p>
+</section>
+</main>
+
+<footer>⚜ EMPIRE RANKING ⚜</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
